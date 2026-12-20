@@ -1,0 +1,11 @@
+"variable","n_revisor1","n_revisor2","pct_acuerdo","kappa","kappa_ci_low","kappa_ci_high","pabak"
+"Training and education",152,146,93,0.816,0.718,0.9,0.86
+"PEAM frequency and clinical exposure",9,4,93.5,-0.028,-0.047,-0.009,0.87
+"Equipment and resources",25,24,95.5,0.791,0.637,0.915,0.91
+"Protocols and documentation",13,14,94.5,0.563,0.294,0.769,0.89
+"Checklists and cognitive aids",4,7,98.5,0.72,0.28,1,0.97
+"Debriefing and case review",8,22,93,0.504,0.267,0.697,0.86
+"Teamwork",9,10,95.5,0.503,0.164,0.762,0.91
+"Anaesthesiology rotations and specialist training",9,10,98.5,0.834,0.579,1,0.97
+"excluir",11,16,97.5,0.802,0.582,0.95,0.95
+"GLOBAL (8 temas x 200 respuestas)",229,237,95.2,0.809,0.767,0.851,0.905
